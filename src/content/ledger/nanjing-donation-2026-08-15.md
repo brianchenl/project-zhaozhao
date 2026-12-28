@@ -6,7 +6,7 @@ actor: 马库斯·德雷特斯、白士杰、钟灏松、于聍鹏、徐伟哲�
 kind: action
 published: '2026-09-08'
 updated: '2026-10-04'
-status: published
+status: draft
 languages: [zh-CN]
 sources:
   - title: 中法青年联手，他们带着20公斤日本侵华罪证再来南京

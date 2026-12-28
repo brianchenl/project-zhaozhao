@@ -26,7 +26,7 @@ export async function exportData(format: 'json' | 'csv' | 'llms', site: URL | un
   return new Response([
     `# ${u.brand}`, '', `> ${u.homeIntro}`, `> ${u.citationNote}`, `> ${u.footerNote}`, '',
     `## ${u.allEntries}`,
-    ...entries.map(e => `- [${e.title}](${e.url}) [${e.languages[0]}]: ${e.summary}`), '',
+    ...entries.map(e => `- [${e.title}](${e.url}) [${e.languages[0]}]: ${e.summary} [${t(e.languages[0]).sources}](${e.url}#sources)`), '',
     `## ${u.dataLinks}`,
     ...(['about', 'methodology', 'corrections', 'data'] as const).map(p => `- [${u.nav[p]}](${absolute('/' + p + '/')})`),
     `- [${u.json}](${absolute('/data/entries.json')})`, ''

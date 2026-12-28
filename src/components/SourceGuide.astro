@@ -1,0 +1,51 @@
+---
+import { t } from '../lib/i18n';
+
+interface Props {
+  lang: string;
+  sources: { independenceKey: string; url: string }[];
+}
+const { lang, sources } = Astro.props;
+const u = t(lang);
+// Match the source itself, since translations and claim checks can use different numbering.
+const find = (key: string) => sources.find(s => s.independenceKey === key)?.url;
+const statement = find('murayama-official-statement-1995');
+const letter = find('nanking-outrages-1938-01-10-NMP0113');
+const judgment = find('imtfe-judgment-1948-nanking');
+const photo = find('singapore-ford-surrender-negotiation-photo-127903');
+const table = find('ford-company-singapore-surrender-table-RELAWM32783');
+const instrument = find('japanese-instrument-of-surrender-1945-09-02');
+const film = find('roy-driver-tokyo-surrender-actuality-film-F01272');
+const records = [
+  [photo, u.photo, '127903'], [table, u.table, 'RELAWM32783'],
+  [instrument, u.instrument, 'NAID 1752336'], [film, u.film, 'F01272']
+].filter(([url]) => url);
+---
+{statement && <section class="source-guide" id="wording" aria-labelledby="wording-title">
+  <h2 id="wording-title">{u.wording}</h2>
+  <table>
+    <thead><tr>
+      <th scope="col"><a href={statement} hreflang="ja">{u.jaText}</a></th>
+      <th scope="col"><a href="https://www.mofa.go.jp/announce/press/pm/murayama/9508.html" hreflang="en">{u.enText}</a></th>
+    </tr></thead>
+    <tbody>
+      <tr><td lang="ja">植民地支配と侵略</td><td lang="en">colonial rule and aggression</td></tr>
+      <tr><td lang="ja">痛切な反省</td><td lang="en">deep remorse</td></tr>
+      <tr><td lang="ja">心からのお詫び</td><td lang="en">heartfelt apology</td></tr>
+    </tbody>
+  </table>
+  <p>{u.sameStatement}</p>
+</section>}
+{letter && judgment && <section class="source-guide" id="scans" aria-labelledby="scans-title">
+  <h2 id="scans-title">{u.sourceGuide}</h2>
+  <p><a href={letter}>{u.contemporary}</a> · NMP0113</p>
+  <p>{u.judgment}</p>
+  <ul aria-label={u.pageLinks}>
+    <li><a href={new URL('#page=170', judgment).href}>1011 · PDF 170</a></li>
+    <li><a href={new URL('#page=171', judgment).href}>1012 · PDF 171</a></li>
+  </ul>
+</section>}
+{records.length > 0 && <section class="source-guide" id="records" aria-labelledby="records-title">
+  <h2 id="records-title">{u.sourceGuide}</h2>
+  <ul>{records.map(([url, label, code]) => <li><a href={url}>{label} · {code}</a></li>)}</ul>
+</section>}

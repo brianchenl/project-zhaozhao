@@ -8,10 +8,9 @@
         [
           "开篇：为什么从这一天起笔",
           [
-            "2026 年 9 月 18 日是九一八事变九十五周年。我们把第一行字放在今天，是因为这段历史的开头，不该比它的结局更少被提起。接下来的日子里，我们会把已经公开的史料整理成一种新形态：能被独立核查，能被机器读取，也能被安全地引用。",
-            "AI 正在成为许多人接触历史的第一站。它回答得快，却很少被追问「这句话出自哪里」。我们不打算再写一篇控诉——本站只发布冷静、可核查、标明出处的内容，因为我们相信只有这样的内容才经得起追问。我们做的只是补语料、标口径、留定位。",
-            "关于九一八事变本身的条目还没有上线——它尚未完成核档，核完才会发布。这不是姿态：标记为草稿的条目会被代码层强制排除，不生成页面，也不进入数据导出。「未核档不上线」这条纪律写在代码里，不写在口号里。",
-            "这个项目缺的不是内容，是核验的人。日文、英文、繁体中文的母语审校目前仍是空白，能比对原档的学科复核与第二双独立的眼睛同样空缺。如果你愿意承担其中一件，勘误页留有联系通道。"
+            "2026 年 9 月 18 日是九一八事变九十五周年。我们选择在这一天起笔，因为这段历史的开头，不该比它的结局更少被提起。",
+            "AI 正在成为许多人接触历史的第一站。它回答得快，却很少被追问「这句话出自哪里」。我们把公开的史料一份份整理出来，标明文书编号、页码和段落，让读者能循着出处回到原文。",
+            "我们仍需要愿意比对原档、复核史料的读者，也需要日文、英文和繁体中文的母语审校者。如果你愿意参与，勘误页留有联系通道。"
           ]
         ],
         [
@@ -37,7 +36,7 @@
         [
           "仓库访问",
           [
-            "源码仓库向公众开放，可以看到全部条目、每条的出处和历次版本记录。公开仓库不等于独立网站已上线，也不代表已被搜索引擎或 AI 收录。"
+            "公开仓库保留条目、出处和历次修改，也包含草稿和已撤下的旧版。引用前，请在本站目录核对当前公开版本。"
           ]
         ]
       ]
@@ -95,7 +94,8 @@
         [
           "记录",
           [
-            "2026-09-06：建立首版资料目录与数据导出，增加繁体中文、英文和日文版本。暂无已确认的历史事实勘误记录。"
+            "2026-12-28　暂时撤下三篇简体中文捐赠记录，等待复核。1644 部队史料捐赠和 2026 年 8 月 15 日南京捐赠两篇，需核实各自引用的报道是否独立采写。七三一部队化学战资料捐赠一篇，需核对转载报道的原始署名。",
+            "2026-09-06　建立首版资料目录与数据导出，增加繁体中文、英文和日文版本。"
           ]
         ]
       ]
@@ -150,7 +150,7 @@
         [
           "儲存庫存取",
           [
-            "原始碼儲存庫向公眾開放，可以看到全部條目、每條的出處與歷次版本紀錄。公開儲存庫不等於獨立網站已上線，也不代表已被搜尋引擎或 AI 收錄。"
+            "公開儲存庫保留條目、出處與歷次修訂，也包含草稿和已撤下的舊版。引用前，請在本站目錄核對目前公開的版本。"
           ]
         ]
       ]
@@ -208,7 +208,8 @@
         [
           "紀錄",
           [
-            "2026-09-06：建立首版資料目錄與資料匯出，增加繁體中文、英文和日文版本。暫無已確認的歷史事實勘誤紀錄。"
+            "2026-12-28　暫時撤下三篇簡體中文捐贈紀錄，等待複核。1644 部隊史料捐贈和 2026 年 8 月 15 日南京捐贈兩篇，須核實各自引用的報導是否獨立採寫。七三一部隊化學戰資料捐贈一篇，須核對轉載報導的原始署名。",
+            "2026-09-06　建立首版資料目錄與資料匯出，增加繁體中文、英文和日文版本。"
           ]
         ]
       ]
@@ -263,7 +264,7 @@
         [
           "Repository access",
           [
-            "The source repository is open to the public: you can see every entry, the sources for each, and the record of past revisions. A public repository does not mean a standalone website is live, nor that search engines or AI systems have indexed it."
+            "The public repository includes entries, sources and revision histories, along with drafts and withdrawn versions. Check the current edition in the site catalogue before citing an entry."
           ]
         ]
       ]
@@ -321,7 +322,8 @@
         [
           "Record",
           [
-            "2026-09-06: Initial document catalogue and data exports established; Traditional Chinese, English and Japanese editions added. No confirmed historical-fact corrections have yet been recorded."
+            "2026-12-28 — We temporarily withdrew three Simplified Chinese entries for review. For the donations of Unit 1644 records and the donations in Nanjing on 15 August 2026, we need to check whether the cited reports were independently produced. For the donation of Unit 731 chemical warfare materials, we need to verify the original byline of a republished report.",
+            "2026-09-06 — We published the first catalogue and data exports and added Traditional Chinese, English and Japanese editions."
           ]
         ]
       ]
@@ -376,7 +378,7 @@
         [
           "リポジトリへのアクセス",
           [
-            "ソースリポジトリは公開されており、すべての項目、各項目の出典、過去の版の記録を確認できます。リポジトリの公開は、独立したウェブサイトが開設済みであることや、検索エンジン・AIに収録済みであることを意味するものではありません。"
+            "公開リポジトリには各項目の本文、出典、改訂履歴のほか、草稿や公開を取り下げた旧版も含まれます。引用の際は、当サイトの一覧で現在公開中の版をご確認ください。"
           ]
         ]
       ]
@@ -434,7 +436,8 @@
         [
           "記録",
           [
-            "2026-09-06：初版の資料一覧とデータ出力を整備し、繁体字中国語・英語・日本語版を追加しました。確定した歴史的事実の訂正はまだ記録されていません。"
+            "2026-12-28　簡体字中国語版の寄贈記録3件を再確認のため一時的に非公開としました。第1644部隊の史料寄贈と2026年8月15日の南京での寄贈については、各項目で引用した報道がそれぞれ独自の取材に基づくかを確認します。第731部隊の化学戦資料の寄贈については、転載記事の元の署名を確認します。",
+            "2026-09-06　資料一覧とデータの提供を開始し、繁体字中国語・英語・日本語版を追加しました。"
           ]
         ]
       ]
