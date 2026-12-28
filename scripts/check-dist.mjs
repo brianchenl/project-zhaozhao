@@ -80,6 +80,15 @@ for (const entry of data.entries) {
   assert.equal(ld['@type'], entry.collection === 'claims' ? 'ClaimReview' : 'Article');
   assert.equal(ld.url, entry.url);
   assert.deepEqual(ld.citation.map(s => s.url), entry.sources.map(s => s.url));
+  assert.deepEqual(ld.citation.map(s => s.description), entry.sources.map(s => s.locator));
+  entry.sources.forEach((s, index) => {
+    const id = 'source-' + (index + 1);
+    const note = $('#' + id);
+    assert.equal(note.length, 1, entry.path);
+    assert.equal(note.find('.locator').text(), s.locator);
+    assert.equal(note.find('a').first().attr('href'), s.url);
+    assert.equal(note.find('a[href="#' + id + '"]').length, 1);
+  });
   assert.equal(ld.dateModified, entry.updated);
   assert.equal(ld.inLanguage, entry.languages[0]);
   assert.equal($('.translation-note').length, entry.translationOf ? 1 : 0);

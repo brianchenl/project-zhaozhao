@@ -10,13 +10,17 @@ const { lang = 'zh-CN', page } = Astro.props;
 const u = t(lang);
 const content = pages[lang][page];
 const entries = page === 'data' ? await getPublicCatalog(lang === 'zh-CN' ? undefined : lang) : [];
+const openingEntry = page === 'about' && lang === 'zh-CN'
+  ? (await getPublicCatalog(lang)).find(entry => entry.translationKey === 'facts/mukden-incident-1931')
+  : undefined;
 const schema = { '@context': 'https://schema.org', '@type': 'Organization', name: u.brand, alternateName: 'Project Zhaozhao', url: Astro.site?.toString(), sameAs: [repository] };
 ---
 <BaseLayout title={content.title} description={content.description} lang={lang} basePath={`/${page}/`}>
   {page === 'about' && <JsonLd slot="head" schema={schema} />}
   <h1>{content.title}</h1><p class="summary">{content.lead}</p>
-  {content.sections.map(([heading, paragraphs]) => <section>
+  {content.sections.map(([heading, paragraphs], index) => <section>
     <h2>{heading}</h2>{(paragraphs as string[]).map(p => <p>{p}</p>)}
+    {index === 0 && openingEntry && <p>从这里读起：《<a href={openingEntry.path}>{openingEntry.title}</a>》</p>}
   </section>)}
   {page === 'data' && <section>
     <h2>{u.dataLinks}</h2><p>{countText(u.dataCount, entries.length)}</p>

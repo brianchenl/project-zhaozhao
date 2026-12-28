@@ -150,7 +150,29 @@ ol.sources {
   padding-left: 20px;
 }
 
-.sources li { margin-bottom: 16px; }
+.entry-links, .source-guide ul, .source-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+  align-items: baseline;
+  font-size: 14px;
+}
+.entry-links a, .source-guide li a, .source-meta a { display: inline-block; padding-block: 6px; }
+.source-guide ul { margin: 0; padding: 0; list-style: none; }
+.source-guide table { width: 100%; border-collapse: collapse; }
+.source-guide th, .source-guide td {
+  width: 50%;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+.source-guide th { background: #f1ede3; font-size: 14px; }
+.source-guide p { margin: 10px 0 0; font-size: 14px; color: var(--ink-2); }
+.sources li { margin-bottom: 16px; overflow-wrap: anywhere; }
+.sources li:target, #cite:target { background: #f1ede3; outline: 5px solid #f1ede3; }
+.sources li, #cite, #sources { scroll-margin-top: 24px; }
+.source-meta { font-size: 13px; }
 a { overflow-wrap: anywhere; }
 a:focus-visible { outline: 2px solid var(--jade); outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

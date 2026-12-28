@@ -12,7 +12,11 @@ const u = t(lang);
   <ol class="sources">
     {sources.map((s, i) => <li id={`source-${i + 1}`}>
       <a href={s.url}>{s.title}</a>（{s.publisher}）<br />
-      {s.locator} · {u.accessed}: <time datetime={s.accessed}>{s.accessed}</time>
+      <span class="locator">{s.locator}</span>
+      <div class="source-meta">
+        <span>{u.accessed} <time datetime={s.accessed}>{s.accessed}</time></span>
+        <a href={`#source-${i + 1}`} aria-label={`${u.sourceLink} ${i + 1}`}>{u.sourceLink} #{i + 1}</a>
+      </div>
     </li>)}
   </ol>
 </section>

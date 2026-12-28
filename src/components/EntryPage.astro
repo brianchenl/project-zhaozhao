@@ -3,6 +3,7 @@ import { getEntry, render, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import JsonLd from './JsonLd.astro';
 import Sources from './Sources.astro';
+import SourceGuide from './SourceGuide.astro';
 import { isPublic } from '../lib/content-schema.mjs';
 import { baseId, localizedPath } from '../lib/locales.mjs';
 import { getPublicCatalog } from '../lib/catalog';
@@ -29,7 +30,10 @@ const schema: Record<string, unknown> = {
   author: { '@type': 'Organization', name: u.brand, url: Astro.site?.toString() },
   publisher: { '@type': 'Organization', name: u.brand, url: Astro.site?.toString() },
   license: 'https://creativecommons.org/licenses/by/4.0/',
-  citation: d.sources.map(s => ({ '@type': 'CreativeWork', name: s.title, url: s.url, publisher: { '@type': 'Organization', name: s.publisher } }))
+  citation: d.sources.map(s => ({
+    '@type': 'CreativeWork', name: s.title, url: s.url, description: s.locator,
+    publisher: { '@type': 'Organization', name: s.publisher }
+  }))
 };
 if ('claim' in d && verdict) {
   schema.claimReviewed = d.claim;
@@ -48,14 +52,21 @@ if (d.translationOf) schema.translationOfWork = { '@type': 'Article', '@id': new
     {d.translationOf && <aside class="translation-note">{u.translationNote} <a href={originalPath}>{u.original}</a> · {u.sourceVersion}: {d.sourceUpdated}</aside>}
     {'claimContext' in d && <p class="context">{u.context}: {d.claimContext}</p>}
     {'actor' in d && <p>{u.actor}: {d.actor} · {u.documentDate}: <time datetime={d.date}>{d.date}</time></p>}
+    <nav class="entry-links" aria-label={u.sources}>
+      <a href="#sources">{u.sources} ({d.sources.length})</a>
+      <a href="#cite">{u.cite}</a>
+    </nav>
     <Content />
-    <Sources sources={d.sources} lang={lang} />
+    <div id="sources">
+      <SourceGuide sources={d.sources} lang={lang} />
+      <Sources sources={d.sources} lang={lang} />
+    </div>
     <div class="meta">
       {'dateStart' in d && d.dateStart && <div>{u.eventDate}: {d.dateStart}{d.dateEnd ? ` – ${d.dateEnd}` : ''}</div>}
       {'regions' in d && <div>{u.regions}: {d.regions.join(' · ')}</div>}
       <div>{u.created}: <time datetime={d.published}>{d.published}</time> · {u.updated}: <time datetime={d.updated}>{d.updated}</time></div>
       <p>{u.methodNote} <a href={localizedPath(lang, '/methodology/')}>{u.nav.methodology}</a></p>
-      <p>{u.cite}: {u.brand}, “{title}”, {d.updated}, <a href={url}>{url}</a>. {u.citationNote}</p>
+      <p id="cite">{u.cite}: {u.brand}, “{title}”, {d.updated}, <a href={url}>{url}</a>. {u.citationNote}</p>
       <a href={localizedPath(lang, '/corrections/')}>{u.nav.corrections}</a>
     </div>
   </article>

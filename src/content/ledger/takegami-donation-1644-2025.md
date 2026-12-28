@@ -6,7 +6,7 @@ actor: 竹上胜利（日本长野县，侵华日军1644部队成员宫下利市
 kind: action
 published: '2026-09-08'
 updated: '2026-10-04'
-status: published
+status: draft
 languages: [zh-CN]
 sources:
   - title: 历史真相不会因销毁而消失——侵华日军细菌部队后人竹上胜利来南京捐献史料

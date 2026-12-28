@@ -6,7 +6,7 @@ actor: 徐凯睿、杨宇轩、周犇（中学生及运动员）
 kind: action
 published: '2026-09-08'
 updated: '2026-10-04'
-status: published
+status: draft
 languages: [zh-CN]
 sources:
   - title: 纵览热点丨初三学生购买日军化学战资料最新进展，其中一份被定为日军侵华化学战直接罪证，七三一部队罪证陈列馆正式接收
