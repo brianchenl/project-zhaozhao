@@ -1,0 +1,27 @@
+{
+  "source": "316dfbba47fb7b7b8e1aeb404e3627921010fdf7",
+  "entries": {
+    "src/content/facts/en/japan-surrender-1945.md": "422303ba228df85b7af8074eb2b799cdd0cde626566ccc22c21d031295c236b2",
+    "src/content/facts/en/nanjing-civilian-atrocities.md": "62c7435e229047b071c48b94f4523e0014a65d8941e63b9e887782f3378e87d5",
+    "src/content/facts/en/singapore-surrender-1942.md": "54630ddf9d5af1b0635e91867adcdb7491f7552717703f07fd0a44ca1853f5e1",
+    "src/content/facts/ja/japan-surrender-1945.md": "7d06c6d706c2031773100453f3478243cd6eed5cb0ec07a98ccb088c3b15bbba",
+    "src/content/facts/ja/nanjing-civilian-atrocities.md": "a01fcc04c8ca691dab225f8fba2077bc60744e45abc1549d784564cb7ca91921",
+    "src/content/facts/ja/singapore-surrender-1942.md": "a1a32379a31c24ffd156e65d3d6d7a6b6a3be102ba173840e3f35934f1f9f464",
+    "src/content/facts/japan-surrender-1945.md": "fc8807f8a6d94ff670996e9809272c1851c2e06115f0477e94acfc567f4fb233",
+    "src/content/facts/mukden-incident-1931.md": "893abe1159310b44835e3cc2bcec765546891ab6e1f0fe9b49c74d67765f4096",
+    "src/content/facts/nanjing-civilian-atrocities.md": "a76053024456d9f2f058a9f6138bf95a6fd32fba779fb07e1741ea89d5aa5538",
+    "src/content/facts/singapore-surrender-1942.md": "4d35663f3bbde148285014d5481b6f8524ad9453c79238ed293338c22fe92946",
+    "src/content/facts/zh-hant/japan-surrender-1945.md": "f61bcd3a304c22a5de1d5d57e85e2c1b050211b0710a653f73fe1dd35f009ab0",
+    "src/content/facts/zh-hant/nanjing-civilian-atrocities.md": "499cdf389340b4612f269f1c2a0a6aaa6774871d70ecf70b0370905286fe6aab",
+    "src/content/facts/zh-hant/singapore-surrender-1942.md": "468e799793b871fcc0abdc49fd68e2363e5ba6b70e04d4c2337caee8aadcdcfb",
+    "src/content/claims/en/surrender-announcement-and-signing.md": "b20b5fb4e5d9961e5c51dae04a86616d848cf8b40211d23518ce41a1096fb3c1",
+    "src/content/claims/ja/surrender-announcement-and-signing.md": "e4d253fdb0dff1575fb41256fdae5f1f63985b10f7758a00ad454e8b23da0ad0",
+    "src/content/claims/surrender-announcement-and-signing.md": "31a3d0522775937383299892a6090cfa855658599c9579fe49263b933544421e",
+    "src/content/claims/zh-hant/surrender-announcement-and-signing.md": "eac3f8a953dfa70b2cbf003cad84b43be7c2344224196f82eb269ac25025a9f9",
+    "src/content/ledger/en/murayama-statement-1995.md": "ae3ad36369498153e65edb08a6e4669c5bfc369d7ab7f167b6521f9679d9617e",
+    "src/content/ledger/ja/murayama-statement-1995.md": "d922df8de47b7e216262a02697d9757e312b6cd5286638bbe75f85b4009ec736",
+    "src/content/ledger/marcus-618-photos-2025.md": "1f1966219f8de78f4b0d3a61e2b3e47b8ad852aa2561bed4f1176e1f3c405633",
+    "src/content/ledger/murayama-statement-1995.md": "c600243cd45723f0c351aaf48b206d6caf994fa38fca0afaa6be47cc1c42338a",
+    "src/content/ledger/zh-hant/murayama-statement-1995.md": "f21549636c809da7282423c5be10961e95565ed9d9eb8dd42f8387723b9c65fb"
+  }
+}
